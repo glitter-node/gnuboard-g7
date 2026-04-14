@@ -107,6 +107,14 @@ Current event names:
 - `booking_completed`
 - `booking_no_show`
 
+## Versioning and Releases
+
+The current portable release target is `0.1.0`.
+
+Release preparation is documented in `RELEASING.md`.
+
+Use `VERSION`, `module.json`, and `CHANGELOG.md` together when preparing a GitHub distribution update.
+
 ## Runtime Commands
 
 Run portable bundle migrations:
